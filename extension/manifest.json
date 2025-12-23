@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "HN to Twitter Sharer",
+  "version": "1.0",
+  "description": "Adds a tweet button to Hacker News entries.",
+  "permissions": ["activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["https://news.ycombinator.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ],
+  "action": {
+    "default_title": "HN Sharer"
+  }
+}

@@ -1,0 +1,10 @@
+.tweet-btn {
+    margin-left: 8px;
+    opacity: 0.6;
+    transition: opacity 0.2s;
+}
+
+.tweet-btn:hover {
+    opacity: 1;
+    text-decoration: none;
+}
