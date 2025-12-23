@@ -1,3 +1,10 @@
+
+
+
+https://github.com/user-attachments/assets/34c86d27-58bf-4d10-a3e9-7b4eb690bc29
+
+
+
 # Usage:
 Since this is a custom extension, you can install it via Chrome's/Brave's Developer Mode:
 
